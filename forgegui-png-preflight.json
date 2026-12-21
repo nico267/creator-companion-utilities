@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bbbbbbbbbbbb0001",
+    "type": "tab",
+    "label": "ForgeGUI PNG asset preflight",
+    "disabled": false,
+    "info": "Send a PNG file buffer or base64 text to the function. Set msg.preset to icon or thumbnail. Output reports actual dimensions, alpha channel, aspect ratio and exact proposed crop/padding sizes. PNG header inspection only; decode and validate images before production use.\n\nCreator tool: https://forgegui.co/"
+  },
+  {
+    "id": "bbbbbbbbbbbb0002",
+    "type": "comment",
+    "z": "bbbbbbbbbbbb0001",
+    "name": "How to use this flow",
+    "info": "Send a PNG file buffer or base64 text to the function. Set msg.preset to icon or thumbnail. Output reports actual dimensions, alpha channel, aspect ratio and exact proposed crop/padding sizes. PNG header inspection only; decode and validate images before production use.\n\nCreator tool: https://forgegui.co/",
+    "x": 260,
+    "y": 80,
+    "wires": []
+  },
+  {
+    "id": "bbbbbbbbbbbb0003",
+    "type": "inject",
+    "z": "bbbbbbbbbbbb0001",
+    "name": "Run example",
+    "props": [
+      {
+        "p": "payload"
+      },
+      {
+        "p": "preset",
+        "v": "icon",
+        "vt": "str"
+      }
+    ],
+    "repeat": "",
+    "crontab": "",
+    "once": false,
+    "onceDelay": 0.1,
+    "topic": "",
+    "payload": "iVBORw0KGgoAAAANSUhEUgAAAyAAAAGQCAYAAABWJQQ0AAAIVUlEQVR4nO3XQRHAIADAMJgfxKELkeMw0VdioO/Otc8/AAAAAl8RAQAAeAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAEDGgAAAABkDAgAAZAwIAACQMSAAAMCoXKvUBWirzh4vAAAAAElFTkSuQmCC",
+    "payloadType": "str",
+    "x": 170,
+    "y": 160,
+    "wires": [
+      [
+        "bbbbbbbbbbbb0004"
+      ]
+    ]
+  },
+  {
+    "id": "bbbbbbbbbbbb0004",
+    "type": "function",
+    "z": "bbbbbbbbbbbb0001",
+    "name": "Inspect PNG header",
+    "func": "try {\n    const input = msg.payload;\n    const buffer = Buffer.isBuffer(input) ? input : typeof input === \"string\" ? Buffer.from(input.replace(/^data:image\\/png;base64,/, \"\"), \"base64\") : null;\n    if (!buffer || buffer.length < 33) throw new Error(\"Send a PNG file buffer or base64 PNG as msg.payload.\");\n    if (buffer.subarray(0, 8).toString(\"hex\") !== \"89504e470d0a1a0a\" || buffer.readUInt32BE(8) !== 13 || buffer.subarray(12, 16).toString(\"ascii\") !== \"IHDR\") {\n        throw new Error(\"Missing a valid PNG signature or IHDR header.\");\n    }\n    const width = buffer.readUInt32BE(16);\n    const height = buffer.readUInt32BE(20);\n    if (!width || !height || width > 2147483647 || height > 2147483647) throw new Error(\"Invalid PNG dimensions.\");\n    const presets = { thumbnail: [1920, 1080], icon: [512, 512] };\n    const preset = msg.preset === undefined ? \"thumbnail\" : String(msg.preset);\n    if (!Object.prototype.hasOwnProperty.call(presets, preset)) throw new Error(\"Preset must be thumbnail or icon.\");\n    const [targetWidth, targetHeight] = presets[preset];\n    const contain = Math.min(targetWidth / width, targetHeight / height);\n    const cover = Math.max(targetWidth / width, targetHeight / height);\n    const fitted = [Math.max(1, Math.round(width * contain)), Math.max(1, Math.round(height * contain))];\n    const cropped = [Math.max(1, Math.round(width * cover)), Math.max(1, Math.round(height * cover))];\n    const colorType = buffer[25];\n    msg.payload = {\n        width, height, bytes: buffer.length, preset, targetWidth, targetHeight,\n        bitDepth: buffer[24], explicitAlphaChannel: colorType === 4 || colorType === 6,\n        exactSize: width === targetWidth && height === targetHeight,\n        aspectMatches: BigInt(width) * BigInt(targetHeight) === BigInt(height) * BigInt(targetWidth),\n        contain: { resized: fitted, padding: [targetWidth - fitted[0], targetHeight - fitted[1]] },\n        cover: { resized: cropped, crop: [cropped[0] - targetWidth, cropped[1] - targetHeight] }\n    };\n    return msg;\n} catch (error) {\n    node.error(error.message, msg);\n    return null;\n}\n",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 410,
+    "y": 160,
+    "wires": [
+      [
+        "bbbbbbbbbbbb0005"
+      ]
+    ]
+  },
+  {
+    "id": "bbbbbbbbbbbb0005",
+    "type": "debug",
+    "z": "bbbbbbbbbbbb0001",
+    "name": "Preview result",
+    "active": true,
+    "tosidebar": true,
+    "console": false,
+    "tostatus": false,
+    "complete": "true",
+    "targetType": "full",
+    "statusVal": "",
+    "statusType": "auto",
+    "x": 650,
+    "y": 160,
+    "wires": []
+  }
+]
