@@ -1,0 +1,118 @@
+<?xml version='1.0' encoding='utf-8'?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>XML metadata generator</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>nico</Company_Name>
+    <Address_1 />
+    <Address_2 />
+    <City_Town />
+    <State_Province />
+    <Zip_Postal_Code />
+    <Country>China</Country>
+    <Company_WebSite_URL>https://forgegui.co/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>nico</Author_First_Name>
+      <Author_Last_Name />
+      <Author_Email>support@forgegui.co</Author_Email>
+      <Contact_First_Name>nico</Contact_First_Name>
+      <Contact_Last_Name />
+      <Contact_Email>support@forgegui.co</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <Sales_Email />
+      <Support_Email>support@forgegui.co</Support_Email>
+      <General_Email>support@forgegui.co</General_Email>
+      <Sales_Phone />
+      <Support_Phone />
+      <General_Phone />
+      <Fax_Phone />
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>ForgeGUI Asset Check</Program_Name>
+    <Program_Version>0.1.0</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>21</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>0.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code />
+    <Program_Cost_Other />
+    <Program_Type>Freeware</Program_Type>
+    <Program_Release_Status>New Release</Program_Release_Status>
+    <Program_Install_Support>No Install Support</Program_Install_Support>
+    <Program_OS_Support>Mac OS X</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Change_Info>Initial public release.</Program_Change_Info>
+    <Program_Specific_Category>Graphic Apps</Program_Specific_Category>
+    <Program_Category_Class>Graphic Apps::Other</Program_Category_Class>
+    <Program_System_Requirements>Apple silicon, macOS 13 or later; ad-hoc signed, not notarized.</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>8206439</File_Size_Bytes>
+      <File_Size_K>8015</File_Size_K>
+      <File_Size_MB>7.83</File_Size_MB>
+    </File_Info>
+    <Expire_Info>
+      <Has_Expire_Info>N</Has_Expire_Info>
+      <Expire_Count />
+      <Expire_Based_On />
+      <Expire_Other_Info />
+      <Expire_Month />
+      <Expire_Day />
+      <Expire_Year />
+    </Expire_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>game artwork, image check, PNG, thumbnail, icon, macOS</Keywords>
+      <Char_Desc_45>Inspect and prepare game artwork</Char_Desc_45>
+      <Char_Desc_80>Offline Mac utility to inspect artwork and crop or pad it to target dimensions.</Char_Desc_80>
+      <Char_Desc_250>Inspect PNG, JPEG and WebP dimensions and transparency, select a thumbnail or icon preset, preview a crop or transparent padding, and export actual game artwork. Native AppKit utility for Apple silicon macOS 13 or later. MIT licensed.</Char_Desc_250>
+      <Char_Desc_450>Inspect PNG, JPEG and WebP dimensions and transparency, select a thumbnail or icon preset, preview a crop or transparent padding, and export actual game artwork. Native AppKit utility for Apple silicon macOS 13 or later. MIT licensed.</Char_Desc_450>
+      <Char_Desc_2000>Inspect PNG, JPEG and WebP dimensions and transparency, select a thumbnail or icon preset, preview a crop or transparent padding, and export actual game artwork. Native AppKit utility for Apple silicon macOS 13 or later. MIT licensed. Source code: https://github.com/nico267/creator-companion-utilities. The application is distributed as a ZIP archive.</Char_Desc_2000>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://forgegui.co/</Application_Info_URL>
+      <Application_Order_URL />
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/forgegui-asset-check-screenshot.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/forgegui-asset-check-icon.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/forgegui-asset-check.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://github.com/nico267/creator-companion-utilities/releases/download/v0.1.0/forgegui-asset-check-macos-arm64-0.1.0.zip</Primary_Download_URL>
+      <Secondary_Download_URL />
+      <Additional_Download_URL_1 />
+      <Additional_Download_URL_2 />
+    </Download_URLs>
+  </Web_Info>
+  <Permissions>
+    <Distribution_Permissions>Redistribution permitted under the MIT license.</Distribution_Permissions>
+    <EULA>MIT License
+
+Copyright (c) 2026 nico
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</EULA>
+  </Permissions>
+</XML_DIZ_INFO>
