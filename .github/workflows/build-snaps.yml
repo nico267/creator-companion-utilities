@@ -1,0 +1,40 @@
+name: Build Linux Snap packages
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/build-snaps.yml'
+      - 'creator-companion-utilities-0.1.0-source.zip'
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        package:
+          - lyricvideomaker-timing-check
+          - forgegui-asset-check
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract sources
+        run: unzip -q creator-companion-utilities-0.1.0-source.zip -d source
+      - name: Build Snap
+        uses: snapcore/action-build@v1
+        id: build
+        with:
+          path: source/snapcraft/${{ matrix.package }}
+      - name: Inspect installed executable
+        run: |
+          sudo snap install --dangerous "${{ steps.build.outputs.snap }}"
+          snap run "${{ matrix.package }}" --help
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.package }}-snap
+          path: ${{ steps.build.outputs.snap }}
