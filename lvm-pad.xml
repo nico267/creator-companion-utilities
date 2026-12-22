@@ -79,12 +79,12 @@
     <Application_URLs>
       <Application_Info_URL>http://lyricvideomaker.app/</Application_Info_URL>
       <Application_Order_URL />
-      <Application_Screenshot_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/lyricvideomaker-timing-check-screenshot.png</Application_Screenshot_URL>
-      <Application_Icon_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/lyricvideomaker-timing-check-icon.png</Application_Icon_URL>
+      <Application_Screenshot_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/lvm-shot.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/lvm-icon.png</Application_Icon_URL>
       <Application_XML_File_URL>https://raw.githubusercontent.com/nico267/creator-companion-utilities/main/lvm-pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://github.com/nico267/creator-companion-utilities/releases/download/v0.1.0/lyricvideomaker-timing-check-macos-arm64-0.1.0.zip</Primary_Download_URL>
+      <Primary_Download_URL>https://github.com/nico267/creator-companion-utilities/releases/download/v0.1.0/lvm-macos-arm64-0.1.0.zip</Primary_Download_URL>
       <Secondary_Download_URL />
       <Additional_Download_URL_1 />
       <Additional_Download_URL_2 />
